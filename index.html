@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+    <link rel="stylesheet" type="text/css" href="style.css"> 
+</head>
+<body>
+    <div>
+        <h1>Formulario de Futebol</h1>
+        <p>Preencha este formulário com suas informações</p>
+    </div>
+
+    <form>
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            <div>
+                <label for="fname">Nome:</label><br>
+                <input type="text" id="fname" name="fname" required><br><br>
+            </div>
+            <div> 
+                <label for="lname">Sobrenome:</label><br>
+                <input type="text" id="lname" name="lname" required><br><br>
+            </div>
+            <div>
+                <label for="email">Email:</label><br>
+                <input type="email" name="email" id="email" required><br><br>
+            </div>
+            <div>
+                <label for="data">Data de hoje:</label><br>
+                <input type="date" name="data" id="data" required><br><br>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferências Futebolísticas</legend>
+
+            <div>
+                <label for="time"><strong>Qual time você torce?</strong></label><br>
+                <input type="text" name="time" id="time" required><br><br>
+            </div>
+
+            <div>
+                <label><strong>Quais campeonatos você acompanha?</strong></label><br>
+
+                <input type="checkbox" id="br" name="campeonatos" value="Brasileirão">
+                <label for="br">Brasileirão</label>
+
+                <input type="checkbox" id="lib" name="campeonatos" value="Libertadores">
+                <label for="lib">Libertadores</label>
+
+                <input type="checkbox" id="ucl" name="campeonatos" value="Champions League">
+                <label for="ucl">Champions League</label>
+
+                <input type="checkbox" id="cb" name="campeonatos" value="Copa do Brasil">
+                <label for="cb">Copa do Brasil</label>
+
+                <input type="checkbox" id="pl" name="campeonatos" value="Premier League">
+                <label for="pl">Premier League</label>
+
+                <input type="checkbox" id="wc" name="campeonatos" value="Copa do Mundo">
+                <label for="wc">Copa do Mundo</label>
+                <br><br>
+            </div>
+
+            <div>
+                <label for="jogador"><strong>Qual seu jogador preferido?</strong></label><br>
+                <input type="text" name="jogador" id="jogador"><br><br>
+            </div>
+
+            <div>
+                <label for="time_europa"><strong>Qual seu time da Europa?</strong></label><br>
+                <input type="text" name="time_europa" id="time_europa"><br><br>
+            </div>
+
+            <div>
+                <label for="estadio"><strong>Qual seu estádio preferido?</strong></label><br>
+                <input type="text" name="estadio" id="estadio"><br><br>
+            </div>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
